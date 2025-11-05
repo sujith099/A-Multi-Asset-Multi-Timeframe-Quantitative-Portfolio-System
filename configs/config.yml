@@ -1,0 +1,14 @@
+brokers:
+  binance:
+    api_key: ""
+    api_secret: ""
+    base_url: "https://testnet.binance.vision"
+  ibkr:
+    host: "127.0.0.1"
+    port: 7497
+    client_id: 1
+  zerodha:
+    api_key: ""
+    access_token: ""
+data:
+  csv_dir: "sample_data"

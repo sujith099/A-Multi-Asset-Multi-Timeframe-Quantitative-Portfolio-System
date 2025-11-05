@@ -1,0 +1,14 @@
+{
+  "portfolio_pnl": {
+    "sandbox_pnl": 0.0,
+    "backtest_pnl": 0.0,
+    "pnl_match": "FAIL"
+  },
+  "alphas": {
+    "alpha_1_pairs": { "trades": 0, "pnl": 0.0, "match": "PASS", "analysis": "" },
+    "alpha_2_breakout": { "trades": 0, "pnl": 0.0, "match": "PASS", "analysis": "" },
+    "alpha_3_mtf": { "trades": 0, "pnl": 0.0, "match": "PASS", "analysis": "" },
+    "alpha_4_multi_asset": { "trades": 0, "pnl": 0.0, "match": "PASS", "analysis": "" },
+    "alpha_5_orderbook": { "trades": 0, "pnl": 0.0, "match": "PASS", "analysis": "" }
+  }
+}
